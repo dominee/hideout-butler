@@ -52,6 +52,16 @@ const faqs = [
     answer:
       "Access tokens are encrypted at rest (AES-GCM) and never sent to the browser. Sessions use signed httpOnly cookies. All GGG API calls are made server-side only.",
   },
+  {
+    question: "Does it support PoE2 1.0 and Conquerors of Wraeclast?",
+    answer:
+      "Yes. Conquerors of Wraeclast (launched 2026-12-08) is fully supported and set as the default league. After a Refresh, the app auto-detects Conquerors as your preferred league if you have a character there. Bloodmark, Forgemark, Desecrated, Fractured, and Breach mods all render with distinct coloured rows in the item detail pane, matching their in-game visual treatment.",
+  },
+  {
+    question: "Why does the league dropdown show an old league after the new season launched?",
+    answer:
+      "Hit Refresh. The preferred league is inferred from your character list each time you refresh. After creating a character in Conquerors of Wraeclast and refreshing, the app automatically switches to the new league — even if you have many more characters in older leagues like Runes of Aldur.",
+  },
 ];
 ---
 
